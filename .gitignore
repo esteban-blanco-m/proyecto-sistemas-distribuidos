@@ -13,3 +13,10 @@ build/
 .cursor/
 CLAUDE.md
 AGENTS.md
+pc1_broker
+pc1_sensores
+pc2_analitica
+pc2_control_semaforos
+pc2_db_replica
+pc3_db_mongo
+pc3_monitoreo_consulta
