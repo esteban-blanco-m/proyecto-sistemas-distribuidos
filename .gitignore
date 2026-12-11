@@ -1,0 +1,15 @@
+*.o
+*.out
+broker
+sensores
+analitica
+replica
+db_mongo
+build/
+.vscode/
+.idea/
+.DS_Store
+.claude/
+.cursor/
+CLAUDE.md
+AGENTS.md
